@@ -17,15 +17,15 @@
         Route="MainPage2" />
 
     <ShellContent
-    Title="Home 3"
-    Icon="{StaticResource Icon.ThemedC}"
-    ContentTemplate="{DataTemplate local:MainPage}"
-    Route="MainPage3" />
+        Title="Home 3"
+        Icon="{StaticResource Icon.ThemedC}"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage3" />
 
     <ShellContent
-    Title="Home 4"
-    Icon="{StaticResource Icon.ThemedD}"
-    ContentTemplate="{DataTemplate local:MainPage}"
-    Route="MainPage4" />
+        Title="Home 4"
+        Icon="{StaticResource Icon.ThemedD}"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage4" />
 
 </Shell>
