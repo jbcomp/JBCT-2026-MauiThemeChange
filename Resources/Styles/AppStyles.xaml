@@ -1,0 +1,30 @@
+﻿<ResourceDictionary>
+
+    <Color x:Key="DarkOnLightBackground">#0D0D0D</Color>
+    <Color x:Key="LightOnDarkBackground">#C3C3C3</Color>
+    
+    <FontImageSource x:Key="Icon.ThemedA"
+                     Glyph="A"
+                     FontFamily="OpenSans-Regular"
+                     Color="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource LightOnDarkBackground}}"
+                     Size="20" />
+
+    <FontImageSource x:Key="Icon.ThemedB"
+                     Glyph="B"
+                     FontFamily="OpenSans-Regular"
+                     Color="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource LightOnDarkBackground}}"
+                     Size="20" />
+
+    <FontImageSource x:Key="Icon.ThemedC"
+                 Glyph="C"
+                 FontFamily="OpenSans-Regular"
+                 Color="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource LightOnDarkBackground}}"
+                 Size="20" />
+
+    <FontImageSource x:Key="Icon.ThemedD"
+                 Glyph="D"
+                 FontFamily="OpenSans-Regular"
+                 Color="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource LightOnDarkBackground}}"
+                 Size="20" />
+
+</ResourceDictionary>

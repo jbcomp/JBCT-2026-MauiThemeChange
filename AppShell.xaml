@@ -1,0 +1,31 @@
+<Shell
+    x:Class="MauiThemeChange.AppShell"
+    xmlns:local="clr-namespace:MauiThemeChange"
+    Shell.FlyoutBehavior="Flyout"
+    Title="MauiThemeChange">
+
+    <ShellContent
+        Title="Home"
+        Icon="{StaticResource Icon.ThemedA}"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage1" />
+
+    <ShellContent
+        Title="Home 2"
+        Icon="{StaticResource Icon.ThemedB}"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage2" />
+
+    <ShellContent
+    Title="Home 3"
+    Icon="{StaticResource Icon.ThemedC}"
+    ContentTemplate="{DataTemplate local:MainPage}"
+    Route="MainPage3" />
+
+    <ShellContent
+    Title="Home 4"
+    Icon="{StaticResource Icon.ThemedD}"
+    ContentTemplate="{DataTemplate local:MainPage}"
+    Route="MainPage4" />
+
+</Shell>

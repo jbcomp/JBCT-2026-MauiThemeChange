@@ -1,0 +1,33 @@
+﻿<ContentPage xmlns:local="clr-namespace:MauiThemeChange"
+             x:DataType="local:TestModel"
+             x:Class="MauiThemeChange.MainPage">
+
+    <VerticalStackLayout>
+
+        <Label Text="A random collection of items" Margin="10,40,0,0" />
+        <CollectionView x:Name="MyCollectionView" ItemsSource="{Binding Items}" Margin="10,20,0,0">
+
+            <CollectionView.ItemsLayout>
+                <LinearItemsLayout Orientation="Vertical" ItemSpacing="0" />
+            </CollectionView.ItemsLayout>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="local:TestModelItem">
+                    <Label Text="{Binding Text}" />
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+        <Label Text="Repro instructions:" Margin="10,40,0,0" />
+        <Label Text="- Toggle the theme a few times. This works." Margin="20,5,0,0" />
+        <Label Text="- Scroll to the first item." Margin="20,5,0,0" />
+        <Label Text="- Toggle the theme again. This hangs, then crashes." Margin="20,5,0,0" />
+
+        <Button Text="Toggle Theme" Clicked="ThemeButton_Clicked"  Margin="10,20,10,10" />
+
+        <Button Text="Scroll to First Item" Clicked="ScrollButton_Clicked"  Margin="10,10,10,10" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
